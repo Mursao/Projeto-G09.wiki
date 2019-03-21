@@ -1,6 +1,6 @@
 # **Projeto-G09**
 
-## ## **Utilizadas:**
+## **Utilizadas:**
 1. Java
 2. MySql
 3. Apache 
